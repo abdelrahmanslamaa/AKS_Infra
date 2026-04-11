@@ -1,4 +1,4 @@
-# 🏗️ Azure Kubernetes Infrastructure (IaC)
+# 🏗️ Azure Kubernetes Infrastructure (IaC) 
 
 This repository contains the **Infrastructure as Code (IaC)** used to provision a production-ready environment on Microsoft Azure. The entire stack is modularized using **Terraform** for high reusability and maintainability.
 
